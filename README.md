@@ -1,2 +1,2 @@
 # Melsec.Communication
-三菱通信（MC、Modbus）
+三菱通信（MC）
